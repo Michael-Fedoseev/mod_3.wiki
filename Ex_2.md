@@ -13,7 +13,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
-import MainActivity.this.extracted ();
+
 
 public class MainActivity extends AppCompatActivity {
 
